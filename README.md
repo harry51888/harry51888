@@ -1,11 +1,12 @@
 # 👋 Hello there, I'm Sirui (Harry) Zou
 
-\<a href="[https://github.com/harry51888](https://github.com/harry51888)"\>
-\<img align="center" src="[https://github-readme-stats.vercel.app/api?username=harry51888\&show\_icons=true\&theme=radical\&rank\_icon=github](https://github-readme-stats.vercel.app/api?username=harry51888&show_icons=true&theme=radical&rank_icon=github)" /\>
-\</a\>
-\<a href="[https://github.com/harry51888](https://github.com/harry51888)"\>
-\<img align="center" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harry51888\&layout=compact\&theme=radical](https://github-readme-stats.vercel.app/api/top-langs/?username=harry51888&layout=compact&theme=radical)" /\>
-\</a\>
+<a href="https://github.com/harry51888">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=harry51888&show_icons=true&theme=radical&rank_icon=github" />
+</a>
+<a href="https://github.com/harry51888">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harry51888&layout=compact&theme=radical" />
+</a>
+
 
 -----
 
@@ -32,19 +33,21 @@ My academic pursuits, from a summer school in **Quantitative Finance at Peking U
 
 **Languages & Frameworks:**
 
-\<p\>
-\<a href="\#"\>\<img alt="Python" src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)"\>\</a\>
-\<a href="\#"\>\<img alt="Django" src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)"\>\</a\>
-\<a href="\#"\>\<img alt="Next.js" src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)"\>\</a\>
-\</p\>
+<p>
+  <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
+  <a href="#"><img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"></a>
+  <a href="#"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"></a>
+</p>
+
 
 **Fields of Interest:**
 
-\<p\>
-\<a href="\#"\>\<img alt="Quantitative Finance" src="[https://img.shields.io/badge/-Quantitative%20Finance-blueviolet?style=for-the-badge](https://img.shields.io/badge/-Quantitative%20Finance-blueviolet?style=for-the-badge)"\>\</a\>
-\<a href="\#"\>\<img alt="AI & Machine Learning" src="[https://img.shields.io/badge/-AI%20&%20Machine%20Learning-orange?style=for-the-badge](https://img.shields.io/badge/-AI%20&%20Machine%20Learning-orange?style=for-the-badge)"\>\</a\>
-\<a href="\#"\>\<img alt="Web Development" src="[https://img.shields.io/badge/-Web%20Development-blue?style=for-the-badge](https://img.shields.io/badge/-Web%20Development-blue?style=for-the-badge)"\>\</a\>
-\</p\>
+<p>
+  <a href="#"><img alt="Quantitative Finance" src="https://img.shields.io/badge/-Quantitative%20Finance-blueviolet?style=for-the-badge"></a>
+  <a href="#"><img alt="AI & Machine Learning" src="https://img.shields.io/badge/-AI%20&%20Machine%20Learning-orange?style=for-the-badge"></a>
+  <a href="#"><img alt="Web Development" src="https://img.shields.io/badge/-Web%20Development-blue?style=for-the-badge"></a>
+</p>
+
 
 -----
 
