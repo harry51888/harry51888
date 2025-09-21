@@ -1,4 +1,4 @@
-# 👋 Hello there, I'm Sirui (Harry) Zou
+# 👋 Hello there, I'm Sirui Zou
 
 <a href="https://github.com/harry51888">
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=harry51888&show_icons=true&theme=radical&rank_icon=github" />
